@@ -1,5 +1,6 @@
 var NAVTREEINDEX2 =
 {
+"namespacedxx_1_1math.html#ae8b898e075e71875f70842892f1313b4":[1,0,0,3,11],
 "namespacedxx_1_1math.html#aec9e78a6d9d73277d0534e9af91fb0cb":[1,0,0,3,52],
 "namespacedxx_1_1math.html#af1623526c04ead8a6373025b0bddb38a":[1,0,0,3,42],
 "namespacedxx_1_1math.html#af636a01b0dd2b63ddd5703b5e9fceced":[1,0,0,3,51],

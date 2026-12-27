@@ -12,6 +12,7 @@ var module__dxx_8utils =
     [ "either_of", "conceptdxx_1_1utils_1_1either__of.html", null ],
     [ "neither_of", "conceptdxx_1_1utils_1_1neither__of.html", null ],
     [ "declares", "conceptdxx_1_1utils_1_1declares.html", null ],
+    [ "dxx::utils::literals::operator\"\"_fs", "module__dxx_8utils.html#ae7148ef7f267c8ac6f9ba0909c53fab7", null ],
     [ "dxx::utils::range", "module__dxx_8utils.html#ad73397990824007384f48e7ae64557fb", null ],
     [ "dxx::utils::range", "module__dxx_8utils.html#a983d60747421e53c644f4339ef5a242a", null ],
     [ "dxx::utils::range", "module__dxx_8utils.html#a050854d061cf6ffa3b1772a7628b0831", null ],

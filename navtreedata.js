@@ -65,7 +65,7 @@ var NAVTREEINDEX =
 [
 "abs__diff_8xx.html",
 "conceptdxx_1_1utils_1_1pointer.html",
-"namespacedxx_1_1math.html#aec9e78a6d9d73277d0534e9af91fb0cb"
+"namespacedxx_1_1math.html#ae8b898e075e71875f70842892f1313b4"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';
