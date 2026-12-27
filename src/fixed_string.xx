@@ -64,4 +64,17 @@ export
 template <typename Char, uz size>
 FixedString(const Char (&)[size]) -> FixedString<Char, size>;
 
+namespace literals {
+
+/**
+ * @brief Construct a fixed string from a string literal
+ *
+ * Useful for annotations
+ */
+export
+template <FixedString fs>
+[[nodiscard]] consteval auto operator ""_fs() { return fs; }
+
+} // <-- namespace literals
+
 } // <-- namespace dxx::utils
